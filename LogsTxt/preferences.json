@@ -1,0 +1,25 @@
+[
+  {
+    "UserId": "usuario123",
+    "Folders": [
+      "C:\\Users\\marlo\\source\\repos\\LogsTxt\\LogsTxt\\Tests"
+    ],
+    "Filters": [
+      {
+        "Name": "Connection Fail",
+        "SearchTerm": "Database connection failed",
+        "DisplayInterval": 1
+      },
+      {
+        "Name": "WARNINGs",
+        "SearchTerm": "WARNING",
+        "DisplayInterval": 5
+      },
+      {
+        "Name": "Alice logs",
+        "SearchTerm": "User 'alice'",
+        "DisplayInterval": 3
+      }
+    ]
+  }
+]
